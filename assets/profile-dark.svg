@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="582" viewBox="0 0 920 582" role="img" aria-labelledby="title desc">
+  <title id="title">InfinityCat shell profile (dark)</title>
+  <desc id="desc">A dark terminal-style GitHub profile with a cat ASCII mark and public account details.</desc>
+  <style>
+    .body { font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-size: 14px; font-variant-ligatures: none; }
+    .mono { font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; font-size: 13px; font-variant-ligatures: none; white-space: pre; }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect width="100%" height="100%" fill="#0d1117"/>
+  <text x="18" y="28" class="body"><tspan fill="#8b949e">┌─[</tspan><tspan fill="#3fb950">InfinityCat</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">X99</tspan><tspan fill="#8b949e">]─[</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">]</tspan></text>
+  <text x="18" y="46" class="body"><tspan fill="#8b949e">└─</tspan><tspan fill="#c9d1d9">$ fastfetch</tspan></text>
+
+  <text x="18" y="70" class="mono" fill="#58a6ff">                  -`</text>
+  <text x="18" y="88" class="mono" fill="#58a6ff">                 .o+`</text>
+  <text x="18" y="106" class="mono" fill="#58a6ff">                `ooo/</text>
+  <text x="18" y="124" class="mono" fill="#58a6ff">               `+oooo:</text>
+  <text x="18" y="142" class="mono" fill="#58a6ff">              `+oooooo:</text>
+  <text x="18" y="160" class="mono" fill="#58a6ff">              -+oooooo+:</text>
+  <text x="18" y="178" class="mono" fill="#58a6ff">            `/:-:++oooo+:</text>
+  <text x="18" y="196" class="mono" fill="#58a6ff">           `/++++/+++++++:</text>
+  <text x="18" y="214" class="mono" fill="#58a6ff">          `/++++++++++++++:</text>
+  <text x="18" y="232" class="mono" fill="#58a6ff">         `/+++ooooooooooooo/`</text>
+  <text x="18" y="250" class="mono" fill="#58a6ff">        ./ooosssso++osssssso+`</text>
+  <text x="18" y="268" class="mono" fill="#58a6ff">       .oossssso-````/ossssss+`</text>
+  <text x="18" y="286" class="mono" fill="#58a6ff">      -osssssso.      :ssssssso.</text>
+  <text x="18" y="304" class="mono" fill="#58a6ff">     :osssssss/        osssso+++.</text>
+  <text x="18" y="322" class="mono" fill="#58a6ff">    /ossssssss/        +ssssooo/-</text>
+  <text x="18" y="340" class="mono" fill="#58a6ff">  `/ossssso+/:-        -:/+osssso+-</text>
+  <text x="18" y="358" class="mono" fill="#58a6ff"> `+sso+:-`               `.-/+oso:</text>
+  <text x="18" y="376" class="mono" fill="#58a6ff">`++:.                         `-/+/</text>
+  <text x="18" y="394" class="mono" fill="#58a6ff">.`                               `/</text>
+
+  <text x="420" y="70" class="mono" fill="#c9d1d9">InfinityCat@X99</text>
+  <text x="420" y="88" class="mono" fill="#8b949e">----------------</text>
+  <text x="420" y="106" class="mono"><tspan fill="#c9d1d9">Host:                 </tspan><tspan fill="#8b949e">X99</tspan></text>
+  <text x="420" y="124" class="mono"><tspan fill="#c9d1d9">CPU:                  </tspan><tspan fill="#8b949e">11th Gen Intel(R) Core(TM) i5-11400H</tspan></text>
+  <text x="420" y="142" class="mono"><tspan fill="#c9d1d9">CPU clock:            </tspan><tspan fill="#8b949e">2.70 GHz</tspan></text>
+  <text x="420" y="160" class="mono"><tspan fill="#c9d1d9">Logical processors:   </tspan><tspan fill="#8b949e">12</tspan></text>
+  <text x="420" y="178" class="mono"><tspan fill="#c9d1d9">GPU:                  </tspan><tspan fill="#8b949e">NVIDIA GeForce RTX 3050 Ti Laptop GPU</tspan></text>
+  <text x="420" y="196" class="mono"><tspan fill="#c9d1d9">GPU memory:           </tspan><tspan fill="#8b949e">4.0 GiB</tspan></text>
+  <text x="420" y="214" class="mono"><tspan fill="#c9d1d9">Memory total:         </tspan><tspan fill="#8b949e">15.9 GiB</tspan></text>
+  <text x="420" y="232" class="mono"><tspan fill="#c9d1d9">Memory used:          </tspan><tspan fill="#8b949e">9.7 GiB</tspan></text>
+  <text x="420" y="250" class="mono"><tspan fill="#c9d1d9">Memory available:     </tspan><tspan fill="#8b949e">6.2 GiB</tspan></text>
+  <text x="420" y="268" class="mono"><tspan fill="#c9d1d9">Memory load:          </tspan><tspan fill="#8b949e">61%</tspan></text>
+  <text x="420" y="286" class="mono"><tspan fill="#c9d1d9">Storage total:        </tspan><tspan fill="#8b949e">931.5 GiB</tspan></text>
+  <text x="420" y="304" class="mono"><tspan fill="#c9d1d9">Storage used:         </tspan><tspan fill="#8b949e">740.5 GiB</tspan></text>
+  <text x="420" y="322" class="mono"><tspan fill="#c9d1d9">Storage available:    </tspan><tspan fill="#8b949e">191.0 GiB</tspan></text>
+  <text x="420" y="340" class="mono"><tspan fill="#c9d1d9">Architecture:         </tspan><tspan fill="#8b949e">x86_64</tspan></text>
+
+  <text x="18" y="422" class="body"><tspan fill="#8b949e">┌─[</tspan><tspan fill="#3fb950">InfinityCat</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">X99</tspan><tspan fill="#8b949e">]─[</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">]</tspan></text>
+  <text x="18" y="440" class="body"><tspan fill="#8b949e">└─</tspan><tspan fill="#c9d1d9">$ lscpu | grep 'Model name'</tspan></text>
+  <text x="18" y="458" class="mono" fill="#8b949e">11th Gen Intel(R) Core(TM) i5-11400H</text>
+  <text x="18" y="486" class="body"><tspan fill="#8b949e">┌─[</tspan><tspan fill="#3fb950">InfinityCat</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">X99</tspan><tspan fill="#8b949e">]─[</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">]</tspan></text>
+  <text x="18" y="504" class="body"><tspan fill="#8b949e">└─</tspan><tspan fill="#c9d1d9">$ nvidia-smi --query-gpu=name --format=csv,noheader</tspan></text>
+  <text x="18" y="522" class="mono" fill="#8b949e">NVIDIA GeForce RTX 3050 Ti Laptop GPU</text>
+  <text x="18" y="548" class="body"><tspan fill="#8b949e">┌─[</tspan><tspan fill="#3fb950">InfinityCat</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">X99</tspan><tspan fill="#8b949e">]─[</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">]</tspan></text>
+  <text x="18" y="566" class="body"><tspan fill="#8b949e">└─</tspan><tspan fill="#c9d1d9">$ </tspan><tspan fill="#c9d1d9" class="cursor">█</tspan></text>
+</svg>
